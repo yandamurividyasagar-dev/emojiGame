@@ -1,0 +1,28 @@
+.result-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 50px auto;
+  width: 80%;
+  max-width: 500px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.result-text {
+  text-align: center;
+}
+.score-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+.play-again-btn {
+  background-color: #ffce27;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  outline: none;
+}
+.result-img {
+  width: 150px;
+}
